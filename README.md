@@ -1,22 +1,19 @@
-# LA Block Brawler — hosting guide
+# LA Block Brawler — hosting guide (flat version)
+
+Every file sits in one folder, so you can upload them all at once.
 
 ## Put it on GitHub Pages (one time)
-1. On github.com tap **+ → New repository**. Name it e.g. `la-block-brawler`. Keep it Public. Create it.
-2. Tap **Add file → Upload files**. Unzip this folder first, then drag in **everything inside it**
-   (index.html, sw.js, manifest.webmanifest, the `icons` and `img` folders, `.nojekyll`).
-   Uploading folders works from a computer; on a phone use the GitHub app or a desktop-mode browser.
-3. Commit. Then go to **Settings → Pages**, set Source to **Deploy from a branch**, Branch **main**, folder **/ (root)**, Save.
-4. After a minute your game is at `https://YOURNAME.github.io/la-block-brawler/`
+1. github.com → **+ → New repository**, name it e.g. `la-block-brawler`, Public, Create.
+2. **Add file → Upload files**, then choose/select ALL files from this folder (select all in the picker) and upload.
+   (45 files; GitHub allows up to 100 per upload.) Wait for every file to finish, then **Commit changes**.
+3. **Settings → Pages**: Source = Deploy from a branch, Branch = main, folder = / (root), Save.
+4. After about a minute: `https://YOURNAME.github.io/la-block-brawler/`
 
 ## Install on your phone
-- **iPhone/iPad (Safari):** open the link → Share → **Add to Home Screen**. 
-- **Android (Chrome):** open the link → ⋮ → **Install app**.
-Open it once while online and let it sit ~10 seconds. After that it works with no internet.
+- iPhone (Safari): open the link → Share → **Add to Home Screen**.
+- Android (Chrome): ⋮ → **Install app**.
+Open it once online and leave it ~10 seconds; after that it works offline.
 
-## Updating the game
-Replace the changed files in the repo, then open `sw.js` and change `brawler-v1` to `brawler-v2` (any new name).
-That makes phones re-download. Open the app once online to pick up the update.
-
-## Tips
-- Play fullscreen from the home-screen icon. Open fold + portrait = metal handheld layout.
-- If a new version doesn't show up, delete the home-screen icon and add it again.
+## Updating
+Re-upload the changed files (same names overwrite), then in `sw.js` change `brawler-v1` to `brawler-v2`
+so phones fetch the new version. If it doesn't update, delete the home-screen icon and re-add it.
