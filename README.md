@@ -5,7 +5,7 @@ Every file sits in one folder, so you can upload them all at once.
 ## Put it on GitHub Pages (one time)
 1. github.com → **+ → New repository**, name it e.g. `la-block-brawler`, Public, Create.
 2. **Add file → Upload files**, then choose/select ALL files from this folder (select all in the picker) and upload.
-   (51 files; GitHub allows up to 100 per upload.) Wait for every file to finish, then **Commit changes**.
+   (52 files; GitHub allows up to 100 per upload.) Wait for every file to finish, then **Commit changes**.
 3. **Settings → Pages**: Source = Deploy from a branch, Branch = main, folder = / (root), Save.
 4. After about a minute: `https://YOURNAME.github.io/la-block-brawler/`
 
